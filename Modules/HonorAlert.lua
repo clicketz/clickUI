@@ -2,7 +2,7 @@ local alertAmount = 14000
 
 local HonorAlertFrame = CreateFrame("Frame", "HighHonorAlertFrame", UIParent)
 HonorAlertFrame:SetSize(300, 50)
-HonorAlertFrame:SetPoint("TOP", UIParent, "TOP", 0, -150)
+HonorAlertFrame:SetPoint("TOP", UIParent, "TOP", 0, -100)
 HonorAlertFrame:Hide()
 
 local alertIcon = HonorAlertFrame:CreateTexture(nil, "ARTWORK")
@@ -12,7 +12,6 @@ alertIcon:SetTexture(1044077)
 
 local alertText = HonorAlertFrame:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
 alertText:SetPoint("LEFT", alertIcon, "RIGHT", 10, 0)
-alertText:SetText("YOUR HONOR IS OVER " .. alertAmount)
 
 local function TryDisplayHonorAlert()
     local inInstance = IsInInstance()
@@ -38,6 +37,7 @@ local function TryDisplayHonorAlert()
     end
 
     if currentHonor > alertAmount then
+        alertText:SetText("WARNING: HONOR AT " .. currentHonor)
         HonorAlertFrame:Show()
     else
         HonorAlertFrame:Hide()

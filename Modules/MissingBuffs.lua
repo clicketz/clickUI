@@ -65,7 +65,7 @@ end
 
 local displayTexture = C_Spell.GetSpellTexture(myBuffSpells[1])
 
--- sandbox frameHeight calculations since it can be a secret value
+-- Sandboxes arithmetic to bypass restricted userdata exceptions on protected frames.
 local function GetSafeIconSize(frame)
     local height = frame:GetHeight()
 

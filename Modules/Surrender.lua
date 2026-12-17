@@ -1,4 +1,4 @@
--- Entirely taken from Verz
+-- Entirely stolen from Verz
 -- https://github.com/Verubato/mini-surrender
 
 local function Surrender()
@@ -6,7 +6,7 @@ local function Surrender()
         return
     end
 
-    if CanSurrenderArena() then
+    if C_PvP.CanSurrenderArena() then
         print("Successfully surrendered arena.")
         SurrenderArena()
     else

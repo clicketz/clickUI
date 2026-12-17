@@ -1,5 +1,5 @@
 ## Title: !|cFF00A6FFclick|rUI
-## Interface: 120005
+## Interface: 120107
 ## Notes: Mainly a default frame beautification AddOn -- also includes random UI optimization scripts.
 ## Author: clicket
 ## IconTexture: Interface\AddOns\!clickUI\Media\logo
@@ -15,6 +15,8 @@ Core.lua
 Modules\KillingBlow.lua
 Modules\Surrender.lua
 Modules\HonorAlert.lua
+Modules\TalentLoadouts.lua
+# Modules\Dispels.lua
 # Modules\MissingBuffs.lua
 # Modules\AutoPurchaseDragonRidingTalents.lua
 # Modules\EasyDelete.lua
